@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 主色调 */
+    --primary: 240 99% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    /* 分类色彩 */
+    --coding: 262 83% 58%;
+    --writing: 330 81% 60%;
+    --research: 199 89% 48%;
+    --design: 280 85% 60%;
+    --data: 142 71% 45%;
+    --communication: 25 95% 53%;
+    --automation: 220 90% 55%;
+    --integration: 340 82% 50%;
+
+    /* 背景色 */
+    --background: 220 20% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 220 14% 96%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 240 99% 50%;
+
+    --radius: 12px;
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 220 20% 98%;
+    /* ... dark mode variables */
+  }
+}
+
+@layer components {
+  .skill-card {
+    @apply rounded-xl border bg-card text-card-foreground shadow transition-all duration-200;
+  }
+
+  .skill-card:hover {
+    @apply shadow-lg;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

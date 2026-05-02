@@ -1,0 +1,17 @@
+{
+  "name": "agent-skill-hub",
+  "version": "1.0.0",
+  "description": "AI Agent 技能管理中心与工作流可视化平台",
+  "runtime": {
+    "node": "18"
+  },
+  "build": {
+    "command": "npm run build",
+    "output": "dist"
+  },
+  "env": {
+    "KV_NAMESPACE": "skill-hub-storage",
+    "WORKFLOW_MAX_NODES": "50",
+    "DEFAULT_AGENT": "Claude"
+  }
+}
